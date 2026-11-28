@@ -6949,7 +6949,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=47nF%2050V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C53134.html"
 			(at 242.57 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -7113,7 +7113,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=100nF%2050V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C49678.html"
 			(at 40.64 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -7198,7 +7198,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=100nF%2050V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C49678.html"
 			(at 175.26 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -7359,7 +7359,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17513.html"
 			(at 74.93 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -7370,7 +7370,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thick Film Chip Resistor, 1k Ohm, 1%, 1/8W (0.125W), 0805"
 			(at 74.93 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -7519,7 +7519,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=178K%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C228342.html"
 			(at 252.73 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -7603,7 +7603,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=3.3uF%2025V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C342789.html"
 			(at 132.08 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7615,7 +7615,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "MLCC Ceramic Capacitor, 3.3uF, 16V/25V, X5R, 0805"
+		(property "Description" "MLCC Ceramic Capacitor, 3.3uF, 25V, X7R, 0805"
 			(at 132.08 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7840,7 +7840,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=47nF%2050V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C53134.html"
 			(at 107.95 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -8003,7 +8003,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=10uF%2025V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C15850.html"
 			(at 160.02 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8162,7 +8162,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=100pF%2050V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1790.html"
 			(at 110.49 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8246,7 +8246,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=56K%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17756.html"
 			(at 124.46 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8670,7 +8670,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=1.2uH%208A%20inductor"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C187439.html"
 			(at 181.61 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8752,7 +8752,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#cha_MOSFETs"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C6757881.html"
 			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -8763,7 +8763,7 @@
 				)
 			)
 		)
-		(property "Description" "P-MOSFET transistor, drain/source/gate"
+		(property "Description" "N-channel MOSFET 60V 15A TO-252 (RD3L150SNTL1); symbol is PMOS and circuit requires P-channel - verify"
 			(at 74.93 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -8947,7 +8947,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://industrial.panasonic.com/content/data/SC/ds/ds4/DZ2S13000L_E.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C209630.html"
 			(at 80.01 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -8958,7 +8958,7 @@
 				)
 			)
 		)
-		(property "Description" "150mW Silicon Planar Zener Diode, 13V, SOD-523"
+		(property "Description" "150mW Silicon Planar Zener Diode, 13V, SOD-523 (substitute: ROHM EDZVT2R13B; original DZ2S130X0L not stocked)"
 			(at 80.01 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -9106,7 +9106,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=47uF%2016V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C124129.html"
 			(at 242.57 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -9118,7 +9118,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "MLCC Ceramic Capacitor, 47uF, 16V, X5R, 0805"
+		(property "Description" "MLCC Ceramic Capacitor, 47uF, 10V, X5R, 0805 (16V not available in 0805; 10V is 2x derating on 5V)"
 			(at 242.57 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -9191,7 +9191,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=10uF%2025V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C15850.html"
 			(at 180.34 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9353,7 +9353,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=13K%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17455.html"
 			(at 237.49 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9437,7 +9437,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=3.3uF%2025V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C342789.html"
 			(at 266.7 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9449,7 +9449,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "MLCC Ceramic Capacitor, 3.3uF, 16V/25V, X5R, 0805"
+		(property "Description" "MLCC Ceramic Capacitor, 3.3uF, 25V, X7R, 0805"
 			(at 266.7 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9519,7 +9519,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=100pF%2050V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1790.html"
 			(at 245.11 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9945,7 +9945,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.tme.eu/Document/4acc913878197f8c2e30d4b8cdc47230/XT30UPB%20SPEC.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C428721.html"
 			(at 40.64 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -10122,7 +10122,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=1uF%2025V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1712.html"
 			(at 232.41 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -10604,7 +10604,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=100nF%2050V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C49678.html"
 			(at 74.93 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -10688,7 +10688,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=49.9K%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2930203.html"
 			(at 242.57 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10773,7 +10773,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=10uF%2025V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C15850.html"
 			(at 25.4 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -10933,7 +10933,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=100nF%2050V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C49678.html"
 			(at 209.55 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -11018,7 +11018,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=10uF%2025V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C15850.html"
 			(at 232.41 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -11102,7 +11102,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=255K%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C273871.html"
 			(at 186.69 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -11262,7 +11262,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C413552.html"
 			(at 62.23 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -11273,7 +11273,7 @@
 				)
 			)
 		)
-		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+		(property "Description" "Resettable fuse, polymeric PTC, 16V 7A, THT (Littelfuse RGEF700)"
 			(at 62.23 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -11344,7 +11344,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=360K%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17645.html"
 			(at 118.11 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -11506,7 +11506,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=49.9K%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2930203.html"
 			(at 107.95 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -11591,7 +11591,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=1K%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17513.html"
 			(at 171.45 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -12004,7 +12004,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=255K%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C273871.html"
 			(at 52.07 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -12088,7 +12088,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C45783.html"
 			(at 97.79 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -12099,7 +12099,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 22uF, 25V, X5R, 0805 (4 pcs in parallel)"
 			(at 97.79 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -12325,7 +12325,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=1.2uH%208A%20inductor"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C187439.html"
 			(at 46.99 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -12487,7 +12487,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=0.068%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C270861.html"
 			(at 254 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12648,7 +12648,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=56K%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17756.html"
 			(at 259.08 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12826,7 +12826,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=47uF%2016V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C45783.html"
 			(at 107.95 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -12838,7 +12838,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "MLCC Ceramic Capacitor, 47uF, 16V, X5R, 0805"
+		(property "Description" "MLCC Ceramic Capacitor, 22uF, 25V, X5R, 0805 (use 2 in parallel; 47uF/16V is not available in 0805)"
 			(at 107.95 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13219,7 +13219,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=1uF%2025V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1712.html"
 			(at 97.79 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13467,7 +13467,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=10uF%2025V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C15850.html"
 			(at 238.76 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13628,7 +13628,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=3.3nF%2050V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C77062.html"
 			(at 110.49 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13640,7 +13640,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "MLCC Ceramic Capacitor, 3.3nF, 50V, X7R, 0805"
+		(property "Description" "MLCC Ceramic Capacitor, 3.3nF, 50V, C0G, 0805"
 			(at 110.49 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13712,7 +13712,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=13K%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17455.html"
 			(at 102.87 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13963,7 +13963,7 @@
 				)
 			)
 		)
-		(property "Description" "Single-cell battery"
+		(property "Description" "Single-cell battery (not an orderable component)"
 			(at 254 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -14068,7 +14068,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=100nF%2050V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C49678.html"
 			(at 180.34 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -14235,7 +14235,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/471005264152.pdf"
 			(at 106.68 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -14246,7 +14246,7 @@
 				)
 			)
 		)
-		(property "Description" "Single Pole Single Throw (SPST) switch"
+		(property "Description" "SPST rocker switch, 16A 250VAC / 10A 28VDC, panel mount (Wurth 471005264152)"
 			(at 106.68 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -14393,7 +14393,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/search?q=3.3nF%2050V%200805"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C77062.html"
 			(at 245.11 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -14405,7 +14405,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "MLCC Ceramic Capacitor, 3.3nF, 50V, X7R, 0805"
+		(property "Description" "MLCC Ceramic Capacitor, 3.3nF, 50V, C0G, 0805"
 			(at 245.11 57.15 0)
 			(hide yes)
 			(show_name no)
