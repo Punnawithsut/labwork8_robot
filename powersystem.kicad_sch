@@ -6937,7 +6937,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 246.38 70.1548 0)
 			(hide yes)
 			(show_name no)
@@ -6946,9 +6946,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=47nF%2050V%200805"
 			(at 242.57 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6957,9 +6958,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 47nF, 50V, X7R, 0805"
 			(at 242.57 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6968,6 +6970,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -7098,7 +7101,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 41.6052 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -7107,9 +7110,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=100nF%2050V%200805"
 			(at 40.64 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -7118,9 +7122,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 0.1uF (100nF), 50V, X7R, 0805"
 			(at 40.64 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -7129,6 +7134,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -7180,7 +7186,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 176.2252 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7189,9 +7195,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=100nF%2050V%200805"
 			(at 175.26 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -7200,9 +7207,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 0.1uF (100nF), 50V, X7R, 0805"
 			(at 175.26 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -7211,6 +7219,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -7498,7 +7507,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 254.508 22.86 90)
 			(hide yes)
 			(show_name no)
@@ -7507,9 +7516,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=178K%200805"
 			(at 252.73 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -7518,9 +7528,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thick Film Chip Resistor, 178k Ohm, 1%, 1/8W (0.125W), 0805"
 			(at 252.73 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -7529,6 +7540,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -7579,7 +7591,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 133.0452 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7588,9 +7600,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=3.3uF%2025V%200805"
 			(at 132.08 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7599,9 +7612,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 3.3uF, 16V/25V, X5R, 0805"
 			(at 132.08 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7610,6 +7624,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -7813,7 +7828,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 111.76 165.4048 0)
 			(hide yes)
 			(show_name no)
@@ -7822,9 +7837,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=47nF%2050V%200805"
 			(at 107.95 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -7833,9 +7849,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 47nF, 50V, X7R, 0805"
 			(at 107.95 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -7844,6 +7861,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -7973,7 +7991,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 160.9852 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7982,9 +8000,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=10uF%2025V%200805"
 			(at 160.02 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -7993,9 +8012,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 10uF, 16V/25V, X5R, 0805"
 			(at 160.02 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8004,6 +8024,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -8129,7 +8150,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 114.3 146.3548 0)
 			(hide yes)
 			(show_name no)
@@ -8138,9 +8159,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=100pF%2050V%200805"
 			(at 110.49 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8149,9 +8171,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 100pF, 50V, C0G/NP0, 0805"
 			(at 110.49 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8160,6 +8183,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -8210,7 +8234,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 124.46 123.952 90)
 			(hide yes)
 			(show_name no)
@@ -8219,9 +8243,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=56K%200805"
 			(at 124.46 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8230,9 +8255,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thick Film Chip Resistor, 56k Ohm, 1%, 1/8W (0.125W), 0805"
 			(at 124.46 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8241,6 +8267,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -8368,7 +8395,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPS61088RHLR:IC_TPS61088RHLR"
+		(property "Footprint" "Package_DFN_QFN:VQFN-20-1EP_3.5x4.5mm_P0.5mm"
 			(at 208.28 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8378,9 +8405,10 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TPS61088RHLR_Texas_Instruments.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/DC-DC-Converters_TI_TPS61088RHLR_TPS61088RHLR_C87357.html"
 			(at 208.28 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8390,9 +8418,10 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
 			)
 		)
-		(property "Description" "10-A Fully-Integrated Synchronous Boost Converter"
+		(property "Description" "Synchronous Boost Converter IC, 2.7V-12V In, 10A Switch, VQFN-20"
 			(at 208.28 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8402,6 +8431,7 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TPS61088RHLR_Texas_Instruments.pdf"
@@ -8628,7 +8658,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_6.3x6.3_H3"
 			(at 181.61 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8637,9 +8667,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=1.2uH%208A%20inductor"
 			(at 181.61 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8648,9 +8679,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "Shielded SMD Power Inductor, 1.2uH, >=8A Saturation Current"
 			(at 181.61 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8659,6 +8691,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9061,7 +9094,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 241.6048 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -9070,9 +9103,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=47uF%2016V%200805"
 			(at 242.57 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -9081,9 +9115,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 47uF, 16V, X5R, 0805"
 			(at 242.57 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -9092,6 +9127,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9143,7 +9179,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 181.3052 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9152,9 +9188,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=10uF%2025V%200805"
 			(at 180.34 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9163,9 +9200,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 10uF, 16V/25V, X5R, 0805"
 			(at 180.34 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9174,6 +9212,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9302,7 +9341,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 237.49 58.928 90)
 			(hide yes)
 			(show_name no)
@@ -9311,9 +9350,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=13K%200805"
 			(at 237.49 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9322,9 +9362,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thick Film Chip Resistor, 13k Ohm, 1%, 1/8W (0.125W), 0805"
 			(at 237.49 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9333,6 +9374,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9383,7 +9425,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 267.6652 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -9392,9 +9434,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=3.3uF%2025V%200805"
 			(at 266.7 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9403,9 +9446,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 3.3uF, 16V/25V, X5R, 0805"
 			(at 266.7 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9414,6 +9458,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9462,7 +9507,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 248.92 51.1048 0)
 			(hide yes)
 			(show_name no)
@@ -9471,9 +9516,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=100pF%2050V%200805"
 			(at 245.11 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9482,9 +9528,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 100pF, 50V, C0G/NP0, 0805"
 			(at 245.11 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9493,6 +9540,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -9621,7 +9669,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPS61088RHLR:IC_TPS61088RHLR"
+		(property "Footprint" "Package_DFN_QFN:VQFN-20-1EP_3.5x4.5mm_P0.5mm"
 			(at 73.66 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -9631,9 +9679,10 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/TPS61088RHLR_Texas_Instruments.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/DC-DC-Converters_TI_TPS61088RHLR_TPS61088RHLR_C87357.html"
 			(at 73.66 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -9643,9 +9692,10 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
 			)
 		)
-		(property "Description" "10-A Fully-Integrated Synchronous Boost Converter"
+		(property "Description" "Synchronous Boost Converter IC, 2.7V-12V In, 10A Switch, VQFN-20"
 			(at 73.66 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -9655,6 +9705,7 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/TPS61088RHLR_Texas_Instruments.pdf"
@@ -10059,7 +10110,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 231.4448 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -10068,9 +10119,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=1uF%2025V%200805"
 			(at 232.41 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -10079,9 +10131,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 1uF, 25V, X7R, 0805"
 			(at 232.41 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -10090,6 +10143,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10217,7 +10271,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TP5000:QFN16-4X4"
+		(property "Footprint" "Package_DFN_QFN:QFN-16-1EP_4x4mm_P0.65mm_EP2.7x2.7mm"
 			(at 212.09 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -10227,9 +10281,10 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://components101.com/sites/default/files/component_datasheet/TP5000-Datasheet.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/Battery-Management_TOPPOWER-Nanjing-Extension-Microelectronics-TP5000-QFN16_C51699.html"
 			(at 212.09 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -10238,9 +10293,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "2A switching 4.2V lithium battery lithium iron /3.6V Battery charger"
+		(property "Description" "1-Cell Li-ion / LiFePO4 Switching Buck Battery Charger IC, 2A, QFN-16"
 			(at 212.09 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -10249,6 +10305,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "MANUFACTURER" "sealey"
@@ -10535,7 +10592,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 78.74 190.8048 0)
 			(hide yes)
 			(show_name no)
@@ -10544,9 +10601,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=100nF%2050V%200805"
 			(at 74.93 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -10555,9 +10613,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 0.1uF (100nF), 50V, X7R, 0805"
 			(at 74.93 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -10566,6 +10625,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10616,7 +10676,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 242.57 69.088 90)
 			(hide yes)
 			(show_name no)
@@ -10625,9 +10685,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=49.9K%200805"
 			(at 242.57 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10636,9 +10697,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thick Film Chip Resistor, 49.9k Ohm, 1%, 1/8W (0.125W), 0805"
 			(at 242.57 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10647,6 +10709,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10698,7 +10761,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 26.3652 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -10707,9 +10770,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=10uF%2025V%200805"
 			(at 25.4 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -10718,9 +10782,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 10uF, 16V/25V, X5R, 0805"
 			(at 25.4 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -10729,6 +10794,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10855,7 +10921,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 213.36 95.5548 0)
 			(hide yes)
 			(show_name no)
@@ -10864,9 +10930,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=100nF%2050V%200805"
 			(at 209.55 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -10875,9 +10942,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 0.1uF (100nF), 50V, X7R, 0805"
 			(at 209.55 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -10886,6 +10954,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10937,7 +11006,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 233.3752 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10946,9 +11015,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=10uF%2025V%200805"
 			(at 232.41 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -10957,9 +11027,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 10uF, 16V/25V, X5R, 0805"
 			(at 232.41 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -10968,6 +11039,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11018,7 +11090,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 188.468 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -11027,9 +11099,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=255K%200805"
 			(at 186.69 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -11038,9 +11111,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thick Film Chip Resistor, 255k Ohm, 1%, 1/8W (0.125W), 0805"
 			(at 186.69 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -11049,6 +11123,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11257,7 +11332,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 119.888 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -11266,9 +11341,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=360K%200805"
 			(at 118.11 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -11277,9 +11353,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thick Film Chip Resistor, 360k Ohm, 1%, 1/8W (0.125W), 0805"
 			(at 118.11 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -11288,6 +11365,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11416,7 +11494,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 107.95 164.338 90)
 			(hide yes)
 			(show_name no)
@@ -11425,9 +11503,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=49.9K%200805"
 			(at 107.95 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -11436,9 +11515,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thick Film Chip Resistor, 49.9k Ohm, 1%, 1/8W (0.125W), 0805"
 			(at 107.95 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -11447,6 +11527,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11498,7 +11579,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 169.672 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -11507,9 +11588,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=1K%200805"
 			(at 171.45 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -11518,9 +11600,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thick Film Chip Resistor, 1k Ohm, 1%, 1/8W (0.125W), 0805"
 			(at 171.45 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -11529,6 +11612,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11813,7 +11897,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 157.48 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11822,9 +11906,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/_Yongyu-Photoelectric-_C434431.html"
 			(at 157.48 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11833,9 +11918,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "SMD Chip LED, Red, 0805 (2012 Metric)"
 			(at 157.48 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11844,6 +11930,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
@@ -11905,7 +11992,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 53.848 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -11914,9 +12001,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=255K%200805"
 			(at 52.07 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -11925,9 +12013,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thick Film Chip Resistor, 255k Ohm, 1%, 1/8W (0.125W), 0805"
 			(at 52.07 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -11936,6 +12025,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -12223,7 +12313,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_6.3x6.3_H3"
 			(at 46.99 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -12232,9 +12322,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=1.2uH%208A%20inductor"
 			(at 46.99 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -12243,9 +12334,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "Shielded SMD Power Inductor, 1.2uH, >=8A Saturation Current"
 			(at 46.99 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -12254,6 +12346,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -12382,7 +12475,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 252.222 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -12391,9 +12484,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=0.068%200805"
 			(at 254 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12402,9 +12496,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Current Sense Chip Resistor, 0.068 Ohm (68mR), 1%, 1/4W (0.25W), 0805"
 			(at 254 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12413,6 +12508,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -12540,7 +12636,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 259.08 28.702 90)
 			(hide yes)
 			(show_name no)
@@ -12549,9 +12645,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=56K%200805"
 			(at 259.08 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12560,9 +12657,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thick Film Chip Resistor, 56k Ohm, 1%, 1/8W (0.125W), 0805"
 			(at 259.08 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12571,6 +12669,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -12622,7 +12721,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 146.05 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -12631,9 +12730,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2297.html"
 			(at 146.05 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -12642,9 +12742,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "SMD Chip LED, Green, 0805 (2012 Metric)"
 			(at 146.05 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -12653,6 +12754,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
@@ -12712,7 +12814,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 106.9848 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -12721,9 +12823,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=47uF%2016V%200805"
 			(at 107.95 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -12732,9 +12835,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 47uF, 16V, X5R, 0805"
 			(at 107.95 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -12743,6 +12847,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -13102,7 +13207,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 96.8248 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -13111,9 +13216,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=1uF%2025V%200805"
 			(at 97.79 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13122,9 +13228,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 1uF, 25V, X7R, 0805"
 			(at 97.79 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13133,6 +13240,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -13262,7 +13370,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Bourns-SRN4018"
 			(at 254 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -13271,9 +13379,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C167874.html"
 			(at 254 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -13282,9 +13391,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "Shielded SMD Power Inductor, 4.7uH, 2.3A Rated, 4x4mm"
 			(at 254 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -13293,6 +13403,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -13344,7 +13455,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 239.7252 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -13353,9 +13464,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=10uF%2025V%200805"
 			(at 238.76 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13364,9 +13476,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 10uF, 16V/25V, X5R, 0805"
 			(at 238.76 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13375,6 +13488,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -13502,7 +13616,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 114.3 151.4348 0)
 			(hide yes)
 			(show_name no)
@@ -13511,9 +13625,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=3.3nF%2050V%200805"
 			(at 110.49 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13522,9 +13637,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 3.3nF, 50V, X7R, 0805"
 			(at 110.49 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13533,6 +13649,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -13583,7 +13700,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 102.87 154.178 90)
 			(hide yes)
 			(show_name no)
@@ -13592,9 +13709,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=13K%200805"
 			(at 102.87 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13603,9 +13721,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Thick Film Chip Resistor, 13k Ohm, 1%, 1/8W (0.125W), 0805"
 			(at 102.87 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13614,6 +13733,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -13936,7 +14056,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 181.3052 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -13945,9 +14065,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=100nF%2050V%200805"
 			(at 180.34 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -13956,9 +14077,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 0.1uF (100nF), 50V, X7R, 0805"
 			(at 180.34 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -13967,6 +14089,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -14027,9 +14150,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/88748/ss22.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/schottky-diodes_lge-ss24_C362422.html"
 			(at 265.43 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -14038,9 +14162,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "40V 2A Schottky Diode, SMA"
+		(property "Description" "Schottky Barrier Diode, 40V, 2A, SMA (DO-214AC)"
 			(at 265.43 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -14049,6 +14174,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -14255,7 +14381,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 248.92 56.1848 0)
 			(hide yes)
 			(show_name no)
@@ -14264,9 +14390,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/search?q=3.3nF%2050V%200805"
 			(at 245.11 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -14275,9 +14402,10 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "MLCC Ceramic Capacitor, 3.3nF, 50V, X7R, 0805"
 			(at 245.11 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -14286,6 +14414,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "1"
