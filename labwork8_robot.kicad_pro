@@ -639,7 +639,7 @@
         "uuid": "706acd94-92d5-473a-87e9-d067e3cd4d75"
       }
     ],
-    "used_designators": "#FLG1-6,#PWR1-30,BT1,C1-23,D1-2,F1,J1,L1-3,LED1-2,Q1-3,R1-13,SW1,U1-3",
+    "used_designators": "#FLG1-7,#PWR1-32,BT1,C1-23,D1-2,F1,J1,JP1-2,L1-3,LED1-2,Q1-3,R1-17,SW1,U1-4",
     "variants": []
   },
   "sheets": [

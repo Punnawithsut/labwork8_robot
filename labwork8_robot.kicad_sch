@@ -9,6 +9,32 @@
 		(date "2026-11-10")
 	)
 	(lib_symbols)
+	(junction
+		(at 117.602 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "abfffb39-6aae-4c34-ac7e-384289aa8183")
+	)
+	(wire
+		(pts
+			(xy 110.49 50.8) (xy 117.602 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "859e106d-3742-4555-810e-a732708953f6")
+	)
+	(wire
+		(pts
+			(xy 117.602 50.8) (xy 118.11 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c76942ca-b066-4dc6-8c15-015ad041da78")
+	)
 	(sheet
 		(at 120.396 99.314)
 		(size 48.768 42.164)
@@ -93,6 +119,26 @@
 				(justify left top)
 			)
 		)
+		(pin "5V" output
+			(at 110.49 50.8 0)
+			(uuid "497d5cb0-0762-45c2-98a2-8fbf25c3c821")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "9V" output
+			(at 101.6 44.958 90)
+			(uuid "c9f1fc3e-98f7-47e1-8059-44875d2bec44")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75"
@@ -137,6 +183,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "5V" input
+			(at 117.602 50.8 180)
+			(uuid "d8c81873-161d-43de-99c0-32206984eb6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
