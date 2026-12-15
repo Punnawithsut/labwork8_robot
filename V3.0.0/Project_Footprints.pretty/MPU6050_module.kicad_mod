@@ -1,0 +1,168 @@
+(footprint "MPU6050_module"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 8 -25.7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8995564e-4e8f-4bb2-84a1-54b5ca7c6b3b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "MPU6050_module"
+		(at 8 -24.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8626917e-0800-4f7c-88b7-d08e2cb0bf54")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "26c99385-26e9-47e0-b27c-6a1f605c3e37")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1f4e295-ee1d-4539-96f8-a832bd3f1f9e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start 0 -21)
+		(end 16 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f8e7a598-ccba-4c91-b72a-7a16734def6e")
+	)
+	(fp_rect
+		(start 0 -21)
+		(end 16 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "786fe1df-d3cb-4236-b06d-fb9b24ef2fdf")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 8 -22.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "5b81497e-3874-48f7-ab90-0ace22658e1b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 1.42 -19.37)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1bb09c78-17e1-4e8c-8004-aaba391296ea")
+	)
+	(pad "2" thru_hole circle
+		(at 1.42 -16.83)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "40a4e06d-8c8a-411c-9619-149ee123fa1a")
+	)
+	(pad "3" thru_hole circle
+		(at 1.42 -14.29)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e1a94988-9c56-448c-ae32-6a559ebcf133")
+	)
+	(pad "4" thru_hole circle
+		(at 1.42 -11.75)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "64cc3f3c-6640-4739-8127-6f39c0bb4ad4")
+	)
+	(pad "5" thru_hole circle
+		(at 1.42 -9.21)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "51b6a1f6-61b0-49d8-b08c-dec65966b0bb")
+	)
+	(pad "6" thru_hole circle
+		(at 1.42 -6.67)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f00f164a-dc69-403c-8403-8b979a53d05d")
+	)
+	(pad "7" thru_hole circle
+		(at 1.42 -4.13)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4f3910b6-f343-413a-9c9d-76bb3de178a9")
+	)
+	(pad "8" thru_hole circle
+		(at 1.42 -1.59)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bd4bb263-e6e1-46cf-a078-40681699dd07")
+	)
+	(embedded_fonts no)
+	(model "D:/MPU6050 Accelerometer.step"
+		(offset
+			(xyz 8.5 10.5 2)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 90)
+		)
+	)
+)

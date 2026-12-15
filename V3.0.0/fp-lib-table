@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Project_Footprints") (type "KiCad") (uri "${KIPRJMOD}/Project_Footprints.pretty") (options "") (descr "Footprints for this project (MPU6050, MMC5983MA, TP5000 QFN16)"))
+)

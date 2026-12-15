@@ -1,0 +1,202 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "706acd94-92d5-473a-87e9-d067e3cd4d75")
+	(paper "A4")
+	(title_block
+		(title "Labwork8_Robot")
+		(date "2026-11-10")
+	)
+	(lib_symbols)
+	(sheet
+		(at 120.396 99.314)
+		(size 48.768 42.164)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6933f97b-6462-4933-97e3-f55aa80784dd")
+		(property "Sheetname" "FeedbackSensor"
+			(at 120.396 98.6024 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "feedbacksensor.kicad_sch"
+			(at 120.396 142.0626 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "labwork8_robot"
+				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 53.086 44.958)
+		(size 57.404 44.958)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "828b0c2e-15cd-4987-af0e-7f68645e4ede")
+		(property "Sheetname" "PowerSystem"
+			(at 53.086 44.2464 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "powersystem.kicad_sch"
+			(at 53.086 90.5006 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "labwork8_robot"
+				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 117.602 45.466)
+		(size 52.578 43.688)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a105a14d-9ef5-477b-917d-65e38617c1c4")
+		(property "Sheetname" "Controller"
+			(at 117.602 44.7544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "controller.kicad_sch"
+			(at 117.602 89.7386 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "labwork8_robot"
+				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 180.086 46.736)
+		(size 58.42 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f031abff-f20e-47a9-87cd-fb840b5a9969")
+		(property "Sheetname" "MotorDriver"
+			(at 180.086 46.0244 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "motordriver.kicad_sch"
+			(at 180.086 86.6906 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "labwork8_robot"
+				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

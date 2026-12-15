@@ -1,0 +1,143 @@
+ERC report (2026-12-15T15:45:38, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'SolderJumper_2_Open' doesn't match copy in library 'Jumper'
+    ; warning
+    @(39.37 mm, 80.01 mm): Symbol JP1 [SolderJumper_2_Open]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(53.34 mm, 52.07 mm): Label 'EN_9V'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'SamacSys_Parts'
+    ; warning
+    @(55.88 mm, 49.53 mm): Symbol IC1 [TPS61088QRHLRQ1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'SamacSys_Parts'
+    ; warning
+    @(58.42 mm, 149.86 mm): Symbol IC2 [TP5000-QFN16]
+[lib_symbol_mismatch]: Symbol 'SolderJumper_2_Open' doesn't match copy in library 'Jumper'
+    ; warning
+    @(85.09 mm, 129.54 mm): Symbol JP2 [SolderJumper_2_Open]
+[lib_symbol_mismatch]: Symbol 'USB_C_Receptacle_USB2.0_14P' doesn't match copy in library 'Connector'
+    ; warning
+    @(123.19 mm, 120.65 mm): Symbol J1 [USB_C_Receptacle_USB2.0_14P]
+[lib_symbol_mismatch]: Symbol 'SolderJumper_2_Open' doesn't match copy in library 'Jumper'
+    ; warning
+    @(161.29 mm, 80.01 mm): Symbol JP3 [SolderJumper_2_Open]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(175.26 mm, 52.07 mm): Label 'EN_5V'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'SamacSys_Parts'
+    ; warning
+    @(177.80 mm, 49.53 mm): Symbol IC3 [TPS61088QRHLRQ1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'SamacSys_Parts'
+    ; warning
+    @(208.28 mm, 107.95 mm): Symbol J2 [XT30UPB-M]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(91.44 mm, 100.33 mm): Label 'MTDI/GPIO12/ADC2_CH5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(91.44 mm, 102.87 mm): Label 'MTCK/GPIO13/ADC2_CH4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(91.44 mm, 107.95 mm): Label 'MTDO/GPIO15/ADC2_CH3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 87.63 mm): Label 'U0TXD/GPIO1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 90.17 mm): Label 'U0RXD/GPIO3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 95.25 mm): Label 'GPIO0/BOOT/ADC2_CH1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 97.79 mm): Label 'ADC2_CH2/GPIO2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 100.33 mm): Label 'ADC2_CH0/GPIO4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 102.87 mm): Label 'GPIO5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 115.57 mm): Label 'GPIO23'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 130.81 mm): Label 'SD_CLK/GPIO6'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 133.35 mm): Label 'SD_DATA0/GPIO7'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 135.89 mm): Label 'SD_DATA1/GPIO8'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 138.43 mm): Label 'SD_DATA2/GPIO9'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 140.97 mm): Label 'SD_DATA3/GPIO10'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 143.51 mm): Label 'CMD'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 146.05 mm): Label 'GPIO16'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(177.80 mm, 148.59 mm): Label 'GPIO17'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(237.49 mm, 100.33 mm): Label 'XDA'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(237.49 mm, 102.87 mm): Label 'XCL'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(237.49 mm, 105.41 mm): Label 'ADO'
+[lib_symbol_issues]: The current configuration does not include the symbol library 'MPU6050_module'
+    ; warning
+    @(243.84 mm, 102.87 mm): Symbol U2 [MPU6050_module]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Custom_Library'
+    ; warning
+    @(243.84 mm, 125.73 mm): Symbol U3 [MMC5983MA_Module]
+
+***** Sheet /PowerSystem/
+[multiple_net_names]: Both VIN_5V and VIN_9V are attached to the same items; VIN_5V will be used in the netlist
+    ; warning
+    @(270.51 mm, 111.76 mm): Label 'VIN_5V'
+    @(27.94 mm, 59.69 mm): Label 'VIN_9V'
+[multiple_net_names]: Both +9V and VOUT_9V are attached to the same items; +9V will be used in the netlist
+    ; warning
+    @(80.01 mm, 24.13 mm): Symbol #PWR048 Pin 1 [Power input, Line]
+    @(91.44 mm, 49.53 mm): Label 'VOUT_9V'
+[multiple_net_names]: Both +5V and VOUT_5V are attached to the same items; +5V will be used in the netlist
+    ; warning
+    @(201.93 mm, 24.13 mm): Symbol #PWR049 Pin 1 [Power input, Line]
+    @(176.53 mm, 82.55 mm): Label 'VOUT_5V'
+
+***** Sheet /Controller/
+[multiple_net_names]: Both GPIO19 and INT are attached to the same items; GPIO19 will be used in the netlist
+    ; warning
+    @(177.80 mm, 107.95 mm): Label 'GPIO19'
+    @(220.98 mm, 95.25 mm): Label 'INT'
+[multiple_net_names]: Both GPIO21 and SDA are attached to the same items; GPIO21 will be used in the netlist
+    ; warning
+    @(213.36 mm, 90.17 mm): Label 'GPIO21'
+    @(237.49 mm, 120.65 mm): Label 'SDA'
+[multiple_net_names]: Both GPIO22 and SCL are attached to the same items; GPIO22 will be used in the netlist
+    ; warning
+    @(213.36 mm, 116.84 mm): Label 'GPIO22'
+    @(237.49 mm, 123.19 mm): Label 'SCL'
+
+***** Sheet /MotorDriver/
+
+***** Sheet /FeedbackSensor/
+
+ ** ERC messages: 39  Errors 0  Warnings 39
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
