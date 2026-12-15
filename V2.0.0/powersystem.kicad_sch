@@ -7422,7 +7422,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "019fdab4-2758-4d53-8868-ebfb7202ad45")
-		(property "Reference" "JP3"
+		(property "Reference" "JP1"
 			(at 39.37 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7484,7 +7484,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "JP3")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -7501,7 +7501,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "023332fe-2e0a-4b9d-a0ce-0cc07cf56aa9")
-		(property "Reference" "JP1"
+		(property "Reference" "JP3"
 			(at 161.29 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7563,7 +7563,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "JP1")
+					(reference "JP3")
 					(unit 1)
 				)
 			)
@@ -7581,7 +7581,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "077d29cc-d541-4cf5-9c42-605f4f344225")
-		(property "Reference" "R1"
+		(property "Reference" "R12"
 			(at 228.6 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7645,7 +7645,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "R1")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -7662,7 +7662,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "089e41fc-d109-446d-b2b9-0e300b67b44b")
-		(property "Reference" "C12"
+		(property "Reference" "C24"
 			(at 229.87 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7726,7 +7726,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C12")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -7744,7 +7744,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "095f1545-efae-4765-b9d7-50db2287bf5e")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR018"
 			(at 152.4 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7804,7 +7804,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR03")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -7822,7 +7822,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0fe40126-9758-4496-ba65-4f99e052722f")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR03"
 			(at 27.94 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7883,7 +7883,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR018")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -7900,7 +7900,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "121c86ce-364a-40d2-bc4c-7a5531b3a562")
-		(property "Reference" "C27"
+		(property "Reference" "C19"
 			(at 173.99 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7964,7 +7964,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C27")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -7981,7 +7981,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "157f742f-9604-45e9-8a62-66bb09dfaaa0")
-		(property "Reference" "C24"
+		(property "Reference" "C15"
 			(at 116.586 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8045,7 +8045,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C24")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -8446,7 +8446,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "22a59b0f-50a3-4424-b1c5-63179b535069")
-		(property "Reference" "IC3"
+		(property "Reference" "IC1"
 			(at 72.39 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8681,7 +8681,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "IC3")
+					(reference "IC1")
 					(unit 1)
 				)
 			)
@@ -8698,7 +8698,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ad66d9b-ca97-407a-a4a1-1407837e5859")
-		(property "Reference" "C20"
+		(property "Reference" "C10"
 			(at 83.82 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8762,7 +8762,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C20")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -8779,7 +8779,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f17e821-0887-4d66-abc3-35e54089efb7")
-		(property "Reference" "C23"
+		(property "Reference" "C13"
 			(at 111.506 64.262 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8843,7 +8843,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C23")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -8861,7 +8861,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3157a0dc-42ff-48da-8fd6-b66c995e9713")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR026"
 			(at 210.82 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8921,7 +8921,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR012")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -8938,7 +8938,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3553efce-9ef3-4e19-b4af-23fbf67bccb5")
-		(property "Reference" "R14"
+		(property "Reference" "R8"
 			(at 144.78 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9000,7 +9000,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "R14")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -9018,7 +9018,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "366d32e9-c574-4853-b053-1bd65f44f080")
-		(property "Reference" "D2"
+		(property "Reference" "D1"
 			(at 36.83 168.5924 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9082,7 +9082,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "D2")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -9100,7 +9100,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "38f1f804-be30-42e8-9ea6-57ab4249af51")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR02"
 			(at 30.48 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -9160,7 +9160,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR017")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -9177,7 +9177,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3967331c-41ae-468d-99fb-b0c81e507446")
-		(property "Reference" "C9"
+		(property "Reference" "C21"
 			(at 193.04 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9241,7 +9241,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C9")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -9258,7 +9258,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a1f931b-8246-46e4-b67b-2ea85a011880")
-		(property "Reference" "C14"
+		(property "Reference" "C27"
 			(at 238.506 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9322,7 +9322,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C14")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -9339,7 +9339,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c36fa3b-6410-4195-b72f-acef50a117fc")
-		(property "Reference" "C5"
+		(property "Reference" "C18"
 			(at 167.64 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9403,7 +9403,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C5")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -9421,7 +9421,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3fa3c3ed-73aa-4830-94fa-bf98b3fdee01")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR014"
 			(at 114.3 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -9482,7 +9482,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR023")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -9578,7 +9578,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4546f6d0-60bb-4c35-82b9-efe6b713fae1")
-		(property "Reference" "C22"
+		(property "Reference" "C12"
 			(at 107.95 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9642,7 +9642,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C22")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -9659,7 +9659,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "45e2bcb7-48c8-4949-9526-2ab953ea72d9")
-		(property "Reference" "C26"
+		(property "Reference" "C14"
 			(at 120.65 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9723,7 +9723,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C26")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -9822,7 +9822,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ad2aa45-60cc-4335-b9c8-824e442ce59f")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR023"
 			(at 170.18 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -9882,7 +9882,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR032")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -9899,7 +9899,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c0b3c3c-9d44-4b4b-b87d-9a4af15d9d21")
-		(property "Reference" "R11"
+		(property "Reference" "R6"
 			(at 133.096 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9961,7 +9961,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "R11")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -9979,7 +9979,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ebd0d01-d751-4e0b-bb46-cdd7d88b40ee")
-		(property "Reference" "D1"
+		(property "Reference" "D3"
 			(at 233.68 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10043,7 +10043,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "D1")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -10060,7 +10060,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "590b2c4d-c384-4396-a2f0-81bca48b470e")
-		(property "Reference" "C13"
+		(property "Reference" "C25"
 			(at 233.426 64.262 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10124,7 +10124,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C13")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -10309,7 +10309,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62a2e5a0-d5c4-4db6-9756-ba774b7cd10f")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR030"
 			(at 250.19 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -10369,7 +10369,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR016")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -10387,7 +10387,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65f484ef-6ace-4e73-93cf-84d5e0ae6f74")
-		(property "Reference" "IC1"
+		(property "Reference" "IC3"
 			(at 194.31 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10622,7 +10622,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "IC1")
+					(reference "IC3")
 					(unit 1)
 				)
 			)
@@ -10641,7 +10641,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66c48545-c021-4f13-aeb3-7d0040f9ca08")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 198.12 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10801,7 +10801,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -10818,7 +10818,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a089ed2-a9bd-452e-a29a-868220deba49")
-		(property "Reference" "C10"
+		(property "Reference" "C22"
 			(at 205.74 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10882,7 +10882,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C10")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -10899,7 +10899,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b5e62e2-5a50-4822-8c1f-3eb3af86db50")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR020"
 			(at 158.75 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10959,7 +10959,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR031")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -11058,7 +11058,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7208c8be-7dd0-404e-9912-0ed14ddfe0c5")
-		(property "Reference" "R5"
+		(property "Reference" "R13"
 			(at 231.14 75.184 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11120,7 +11120,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "R5")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -11137,7 +11137,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73b64a4f-25cf-4740-8eab-2451da981759")
-		(property "Reference" "C19"
+		(property "Reference" "C9"
 			(at 71.12 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11201,7 +11201,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C19")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -11219,7 +11219,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74269c69-6d2f-4da0-8831-7ac888c518fa")
-		(property "Reference" "L1"
+		(property "Reference" "L3"
 			(at 153.416 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11283,7 +11283,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "L1")
+					(reference "L3")
 					(unit 1)
 				)
 			)
@@ -11300,7 +11300,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7439f319-e80a-460c-92c1-cee040385b68")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR015"
 			(at 119.38 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11360,7 +11360,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR029")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -11377,7 +11377,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74e61cd4-3902-417c-9ca5-299c7e3b6fe4")
-		(property "Reference" "C4"
+		(property "Reference" "C17"
 			(at 164.084 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11441,7 +11441,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C4")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -11459,7 +11459,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75395e90-9096-4577-9914-4b84006abf96")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR06"
 			(at 48.26 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11519,7 +11519,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR019")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -11537,7 +11537,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "78770689-c139-4d7f-a583-b6a67ff262ae")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR012"
 			(at 88.9 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -11597,7 +11597,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR022")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -11615,7 +11615,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a5af709-8045-42eb-9949-8731588d4da1")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR022"
 			(at 170.18 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11675,7 +11675,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR06")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -11692,7 +11692,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d85d2ec-a980-41c9-bef6-1374e1803d72")
-		(property "Reference" "C11"
+		(property "Reference" "C23"
 			(at 218.44 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11756,7 +11756,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C11")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -11774,7 +11774,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8084ec6b-3ad3-4d21-af9b-4b1016c0ded7")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR024"
 			(at 189.23 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -11834,7 +11834,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR08")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -11851,7 +11851,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81186b31-1ff4-4233-8691-5f6494519a3d")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR019"
 			(at 158.75 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -11911,7 +11911,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR030")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -11929,7 +11929,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "820e7e51-519a-45d7-b91c-77810b6f87d0")
-		(property "Reference" "C8"
+		(property "Reference" "C20"
 			(at 180.34 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11993,7 +11993,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C8")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -12169,7 +12169,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "860127a6-296a-4433-bcc5-aade9d43ce5a")
-		(property "Reference" "R4"
+		(property "Reference" "R11"
 			(at 224.79 54.864 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12231,7 +12231,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "R4")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -12249,7 +12249,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "89d3dbcf-69e7-4af1-86f8-ee2c385181a8")
-		(property "Reference" "C18"
+		(property "Reference" "C8"
 			(at 58.42 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12313,7 +12313,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C18")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -12330,7 +12330,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e37e91b-c29e-46c2-989e-71f10f49228d")
-		(property "Reference" "C4"
+		(property "Reference" "C16"
 			(at 155.194 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12394,7 +12394,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C4")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -12411,7 +12411,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "908ce851-a17f-4dd0-b543-88447cd98ba7")
-		(property "Reference" "R7"
+		(property "Reference" "R15"
 			(at 255.016 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12473,7 +12473,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "R7")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -12491,7 +12491,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9116eec8-849f-45f2-8a6f-c3c5c8b4ad01")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR011"
 			(at 80.01 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -12551,7 +12551,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR021")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -12569,7 +12569,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9131618f-fcfc-45e2-bc52-06a4a4c183f4")
-		(property "Reference" "L3"
+		(property "Reference" "L1"
 			(at 31.496 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12633,7 +12633,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "L3")
+					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -12650,7 +12650,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a5575c7-be2a-4b9e-b678-550e03caf66d")
-		(property "Reference" "C15"
+		(property "Reference" "C2"
 			(at 33.274 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12714,7 +12714,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C15")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -12732,7 +12732,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a01547aa-64b4-458d-835f-9398cf2eef9f")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR016"
 			(at 123.19 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -12792,7 +12792,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR024")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -12810,7 +12810,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a22543da-6820-4a98-9cdb-f99cde113d8e")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR029"
 			(at 245.11 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -12870,7 +12870,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR015")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -12970,7 +12970,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a6662eb1-e011-40d4-8dea-2cb3520625d3")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR028"
 			(at 236.22 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -13031,7 +13031,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR014")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -13126,7 +13126,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ac8834ba-e697-405a-9801-a3444d0ec892")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 123.19 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13228,7 +13228,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -13245,7 +13245,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae077027-8d10-419b-bfdc-76aed99d42a5")
-		(property "Reference" "R9"
+		(property "Reference" "R4"
 			(at 102.87 54.864 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13307,7 +13307,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "R9")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -13325,7 +13325,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae53bed7-b900-4c08-a4ac-b5c7d138010e")
-		(property "Reference" "C1"
+		(property "Reference" "C28"
 			(at 252.73 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13389,7 +13389,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C1")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -13485,7 +13485,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "afde92e7-8e60-4ac4-b4ad-70cb4afea4eb")
-		(property "Reference" "R8"
+		(property "Reference" "R1"
 			(at 43.18 49.784 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13547,7 +13547,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "R8")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -13564,7 +13564,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b687e8ca-3af5-4eb7-a3f8-7b28afff275f")
-		(property "Reference" "C25"
+		(property "Reference" "C26"
 			(at 241.3 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13628,7 +13628,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C25")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -13724,7 +13724,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b8a57794-958b-4116-bb90-c1687c94478a")
-		(property "Reference" "Q3"
+		(property "Reference" "Q1"
 			(at 229.87 101.346 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13789,7 +13789,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "Q3")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -13806,7 +13806,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf6b089b-12f4-4481-b5e1-b1adf43d8595")
-		(property "Reference" "C16"
+		(property "Reference" "C4"
 			(at 42.164 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13870,7 +13870,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C16")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -13888,7 +13888,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c04391e4-f8c9-42ac-b874-4cd1195c85a6")
-		(property "Reference" "C2"
+		(property "Reference" "C1"
 			(at 27.94 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13952,7 +13952,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C2")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -13970,7 +13970,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c348a835-75a4-44b0-899d-e7025cff3de7")
-		(property "Reference" "R15"
+		(property "Reference" "R9"
 			(at 144.78 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -14033,7 +14033,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "R15")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -14051,7 +14051,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c803c24b-cc52-4db8-aea1-d579b7f22a62")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR017"
 			(at 128.27 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -14111,7 +14111,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR025")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -14286,7 +14286,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5196a02-c7ee-4f32-a5bf-39e1789fcf77")
-		(property "Reference" "C21"
+		(property "Reference" "C11"
 			(at 96.52 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14350,7 +14350,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C21")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -14368,7 +14368,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da3d04a9-3339-432e-b2ff-fc3258de33f0")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR021"
 			(at 149.86 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -14429,7 +14429,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR03")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -14446,7 +14446,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df1c7cf1-a2db-449b-9688-fbc7a3fc1000")
-		(property "Reference" "R12"
+		(property "Reference" "R7"
 			(at 133.096 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14508,7 +14508,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "R12")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -14526,7 +14526,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e32e06e6-a19a-4c77-96e7-812b72f175fc")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR01"
 			(at 24.13 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -14586,7 +14586,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR02")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -14603,7 +14603,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e74dc842-252b-4436-b0e0-a14bed85cd5c")
-		(property "Reference" "R4"
+		(property "Reference" "R10"
 			(at 165.1 49.784 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14665,7 +14665,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "R4")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -14683,7 +14683,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9b8caef-e90c-45d0-8290-9928ad975954")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR027"
 			(at 226.06 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -14743,7 +14743,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR01")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -14760,7 +14760,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8dd8cda-81c5-4629-8c60-2a0fbe5fc9b6")
-		(property "Reference" "R6"
+		(property "Reference" "R14"
 			(at 255.016 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14822,7 +14822,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "R6")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -14920,7 +14920,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fbc9f175-5bfa-4232-bd6e-9e3cd854254f")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR025"
 			(at 201.93 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -14980,7 +14980,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR011")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -15075,7 +15075,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd268391-3380-4f63-a542-7c263da3158a")
-		(property "Reference" "R10"
+		(property "Reference" "R5"
 			(at 109.22 75.184 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15137,7 +15137,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "R10")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -15237,7 +15237,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe360d99-cfbd-45d7-b726-03f2a08a2b4f")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR08"
 			(at 67.31 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15297,7 +15297,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "#PWR020")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -15314,7 +15314,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ffd7f21e-af3b-4757-b6a3-8863da744d47")
-		(property "Reference" "C17"
+		(property "Reference" "C5"
 			(at 45.72 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15378,7 +15378,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/828b0c2e-15cd-4987-af0e-7f68645e4ede"
-					(reference "C17")
+					(reference "C5")
 					(unit 1)
 				)
 			)

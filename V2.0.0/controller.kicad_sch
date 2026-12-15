@@ -1224,13 +1224,23 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 102.87) (xy 219.71 102.87)
+			(xy 237.49 102.87) (xy 241.3 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "21f581c2-1ff5-4366-b9b2-53ec67026e74")
+	)
+	(wire
+		(pts
+			(xy 213.36 95.25) (xy 220.98 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bd42bb7-716f-4255-9071-9bee9bc2b8db")
 	)
 	(wire
 		(pts
@@ -1244,7 +1254,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 92.71) (xy 219.71 92.71)
+			(xy 237.49 92.71) (xy 241.3 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1254,7 +1264,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 95.25) (xy 219.71 95.25)
+			(xy 237.49 95.25) (xy 241.3 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1284,7 +1294,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 97.79) (xy 219.71 97.79)
+			(xy 237.49 97.79) (xy 241.3 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1364,7 +1374,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 120.65) (xy 219.71 120.65)
+			(xy 237.49 120.65) (xy 241.3 120.65)
 		)
 		(stroke
 			(width 0)
@@ -1414,7 +1424,17 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 118.11) (xy 219.71 118.11)
+			(xy 213.36 90.17) (xy 220.98 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8495dee8-5ebc-4033-bcff-4ddff07e7b7b")
+	)
+	(wire
+		(pts
+			(xy 237.49 118.11) (xy 241.3 118.11)
 		)
 		(stroke
 			(width 0)
@@ -1434,6 +1454,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 114.3) (xy 220.98 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96d1255a-1cb4-4cee-b9a7-e57daefc3226")
+	)
+	(wire
+		(pts
 			(xy 177.8 95.25) (xy 173.99 95.25)
 		)
 		(stroke
@@ -1444,7 +1474,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 105.41) (xy 219.71 105.41)
+			(xy 237.49 105.41) (xy 241.3 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1454,7 +1484,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 115.57) (xy 219.71 115.57)
+			(xy 237.49 115.57) (xy 241.3 115.57)
 		)
 		(stroke
 			(width 0)
@@ -1484,7 +1514,17 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 90.17) (xy 219.71 90.17)
+			(xy 213.36 116.84) (xy 220.98 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b961769b-2f95-46b4-ba14-014208b168f3")
+	)
+	(wire
+		(pts
+			(xy 237.49 90.17) (xy 241.3 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1514,7 +1554,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 123.19) (xy 219.71 123.19)
+			(xy 237.49 123.19) (xy 241.3 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1554,7 +1594,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 107.95) (xy 219.71 107.95)
+			(xy 237.49 107.95) (xy 241.3 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1584,6 +1624,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 92.71) (xy 220.98 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eeed90bb-211f-43e6-99e4-871435dd41c1")
+	)
+	(wire
+		(pts
 			(xy 91.44 115.57) (xy 107.95 115.57)
 		)
 		(stroke
@@ -1604,7 +1654,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 100.33) (xy 219.71 100.33)
+			(xy 237.49 100.33) (xy 241.3 100.33)
 		)
 		(stroke
 			(width 0)
@@ -3158,6 +3208,16 @@
 			)
 		)
 	)
+	(label "GPIO19"
+		(at 213.36 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "051e6599-d967-44a9-b9ec-8f6cc2833fa1")
+	)
 	(label "GPIO18"
 		(at 177.8 105.41 0)
 		(effects
@@ -3179,7 +3239,7 @@
 		(uuid "0ffcf3ee-4f44-4fb5-93c5-a0fb081a3fbc")
 	)
 	(label "VCC"
-		(at 215.9 90.17 180)
+		(at 237.49 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3189,7 +3249,7 @@
 		(uuid "166ce5dc-b788-4b45-bff2-e2d71a4a0946")
 	)
 	(label "INT"
-		(at 215.9 107.95 180)
+		(at 237.49 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3207,6 +3267,26 @@
 			(justify right bottom)
 		)
 		(uuid "194d2579-dbb3-40d0-bc4e-d4660580b2f0")
+	)
+	(label "SCL"
+		(at 220.98 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d77d5aa-0c06-42b3-8fe0-7406f57a5660")
+	)
+	(label "SCL"
+		(at 220.98 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ded040f-c5ca-4661-a2ab-791a74d947c6")
 	)
 	(label "SD_DATA1/GPIO8"
 		(at 177.8 135.89 0)
@@ -3238,6 +3318,16 @@
 		)
 		(uuid "35fa0b7d-9bc7-4f91-af4d-5aa621889003")
 	)
+	(label "SDA"
+		(at 220.98 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3a5b5a90-f54a-43e1-b767-42b31c1c52a3")
+	)
 	(label "U0RXD/GPIO3"
 		(at 177.8 90.17 0)
 		(effects
@@ -3267,6 +3357,16 @@
 			(justify left bottom)
 		)
 		(uuid "4061f2be-48a1-44b8-9d6d-467fb9e7dfe5")
+	)
+	(label "GPIO22"
+		(at 213.36 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "40e5fb9d-f693-4cf1-9814-ee9bbe942ca4")
 	)
 	(label "GPIO16"
 		(at 177.8 146.05 0)
@@ -3298,8 +3398,18 @@
 		)
 		(uuid "45af4fe6-fc30-4c1b-9a8f-1d6cc788145a")
 	)
+	(label "GPIO18"
+		(at 213.36 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5790e3f7-f877-49e1-8865-a2d7ea17af85")
+	)
 	(label "GND"
-		(at 215.9 92.71 180)
+		(at 237.49 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3309,7 +3419,7 @@
 		(uuid "5a6cb67c-16e3-40c5-bbef-482c0270c69c")
 	)
 	(label "XCL"
-		(at 215.9 102.87 180)
+		(at 237.49 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3319,7 +3429,7 @@
 		(uuid "6097b24f-d99e-4b9e-b2fd-d024db2ef299")
 	)
 	(label "GND"
-		(at 215.9 118.11 180)
+		(at 237.49 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3348,8 +3458,18 @@
 		)
 		(uuid "69495569-5cd1-4e5d-9374-aa031eea154a")
 	)
+	(label "GPIO21"
+		(at 213.36 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "69bb0ef6-a0ff-45ec-9bf8-b1db6f56577b")
+	)
 	(label "SCL"
-		(at 215.9 123.19 180)
+		(at 237.49 123.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3368,8 +3488,18 @@
 		)
 		(uuid "7812e9cf-3bf1-4ab9-95be-1de1e7f267ef")
 	)
+	(label "GPIO21"
+		(at 213.36 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8bca9939-9b85-4558-ace8-c3760b27879e")
+	)
 	(label "ADO"
-		(at 215.9 105.41 180)
+		(at 237.49 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3379,7 +3509,7 @@
 		(uuid "8d560416-417b-41b4-982f-4d5b6703f5d5")
 	)
 	(label "VIN"
-		(at 215.9 115.57 180)
+		(at 237.49 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3399,7 +3529,7 @@
 		(uuid "9924cd03-9a06-443f-ae50-7055d9719e35")
 	)
 	(label "XDA"
-		(at 215.9 100.33 180)
+		(at 237.49 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3429,7 +3559,7 @@
 		(uuid "a4be3d7e-cd9f-4152-9247-c58adf19397b")
 	)
 	(label "SDA"
-		(at 215.9 120.65 180)
+		(at 237.49 120.65 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3437,6 +3567,16 @@
 			(justify right bottom)
 		)
 		(uuid "a560aea5-9460-4107-adf8-910dc7b341c3")
+	)
+	(label "INT"
+		(at 220.98 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a97b02df-fded-4e0e-8742-e972602de946")
 	)
 	(label "GPIO0/BOOT/ADC2_CH1"
 		(at 177.8 95.25 0)
@@ -3449,7 +3589,7 @@
 		(uuid "b0f36cef-7a96-4b73-bb83-e2381d8f121f")
 	)
 	(label "SDA"
-		(at 215.9 97.79 180)
+		(at 237.49 97.79 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3487,6 +3627,16 @@
 			(justify right bottom)
 		)
 		(uuid "c88ddd91-e474-4700-ac1f-2e2f6661e5a1")
+	)
+	(label "GPIO22"
+		(at 213.36 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c9e08e05-d68e-4ddc-a7e0-f94caadaca16")
 	)
 	(label "GPIO21"
 		(at 177.8 110.49 0)
@@ -3569,7 +3719,7 @@
 		(uuid "da9d211b-dfe0-4205-81c2-4cb573877115")
 	)
 	(label "SCL"
-		(at 215.9 95.25 180)
+		(at 237.49 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3608,9 +3758,19 @@
 		)
 		(uuid "f0b10713-fef5-413b-bf4b-c87ba10f80ff")
 	)
+	(label "SDA"
+		(at 220.98 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5d43e46-e4e7-4856-b7f5-3dbb4c7b3c65")
+	)
 	(symbol
 		(lib_id "MPU6050_module:MPU6050_module")
-		(at 222.25 102.87 0)
+		(at 243.84 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3620,8 +3780,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2255a5f1-110e-4b94-93b4-320436a14c4b")
-		(property "Reference" "U4"
-			(at 231.14 97.7899 0)
+		(property "Reference" "U2"
+			(at 252.73 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3632,7 +3792,7 @@
 			)
 		)
 		(property "Value" "MPU6050"
-			(at 231.14 100.3299 0)
+			(at 252.73 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3643,7 +3803,7 @@
 			)
 		)
 		(property "Footprint" "MPU6050_module:MPU6050_module"
-			(at 222.25 102.87 0)
+			(at 243.84 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3654,7 +3814,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mcucity.com/p/664"
-			(at 224.536 111.76 0)
+			(at 246.126 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3665,7 +3825,7 @@
 			)
 		)
 		(property "Description" "GY-521 (CN) MPU-6050 MPU6050 Module 3 Axis analog gyro sensors+ 3 Axis Accelerometer Module"
-			(at 222.758 114.3 0)
+			(at 244.348 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3702,7 +3862,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/a105a14d-9ef5-477b-917d-65e38617c1c4"
-					(reference "U4")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -3720,7 +3880,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e428a1b-7aef-41b9-b38f-88aba57ba8b9")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 143.1133 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3892,7 +4052,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/a105a14d-9ef5-477b-917d-65e38617c1c4"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -3900,7 +4060,7 @@
 	)
 	(symbol
 		(lib_id "Custom_Library:MMC5983MA_Module")
-		(at 222.25 125.73 0)
+		(at 243.84 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3910,8 +4070,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d07820a3-ea95-4cde-835e-a6372d6eca34")
-		(property "Reference" "U5"
-			(at 233.68 118.1099 0)
+		(property "Reference" "U3"
+			(at 255.27 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3922,7 +4082,7 @@
 			)
 		)
 		(property "Value" "MMC5983MA Module"
-			(at 233.68 120.6499 0)
+			(at 255.27 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3933,7 +4093,7 @@
 			)
 		)
 		(property "Footprint" "Custom_Library:MMC5983MA_Module"
-			(at 222.25 125.73 0)
+			(at 243.84 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3944,7 +4104,7 @@
 			)
 		)
 		(property "Datasheet" "https://th.mouser.com/ProductDetail/MEMSIC/MMC5983MA?qs=B6kkDfuK7%2FD5qasHMdEt2g%3D%3D"
-			(at 228.092 127.762 0)
+			(at 249.682 127.762 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3955,7 +4115,7 @@
 			)
 		)
 		(property "Description" "MMC5983MA Magnetometer heading accuracy of ±0.5°, output rates of 1000Hz, ±8G FSR, and 18-bit resolution"
-			(at 227.838 130.556 0)
+			(at 249.428 130.556 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3980,7 +4140,7 @@
 		(instances
 			(project "labwork8_robot"
 				(path "/706acd94-92d5-473a-87e9-d067e3cd4d75/a105a14d-9ef5-477b-917d-65e38617c1c4"
-					(reference "U5")
+					(reference "U3")
 					(unit 1)
 				)
 			)
