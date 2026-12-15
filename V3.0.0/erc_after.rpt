@@ -1,4 +1,4 @@
-ERC report (2026-12-15T15:45:38, Encoding UTF8)
+ERC report (2026-12-15T16:02:12, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
@@ -117,18 +117,18 @@ Report includes: Errors, Warnings, Exclusions
     @(176.53 mm, 82.55 mm): Label 'VOUT_5V'
 
 ***** Sheet /Controller/
-[multiple_net_names]: Both GPIO19 and INT are attached to the same items; GPIO19 will be used in the netlist
-    ; warning
-    @(177.80 mm, 107.95 mm): Label 'GPIO19'
-    @(220.98 mm, 95.25 mm): Label 'INT'
 [multiple_net_names]: Both GPIO21 and SDA are attached to the same items; GPIO21 will be used in the netlist
     ; warning
-    @(213.36 mm, 90.17 mm): Label 'GPIO21'
-    @(237.49 mm, 120.65 mm): Label 'SDA'
+    @(213.36 mm, 114.30 mm): Label 'GPIO21'
+    @(220.98 mm, 90.17 mm): Label 'SDA'
 [multiple_net_names]: Both GPIO22 and SCL are attached to the same items; GPIO22 will be used in the netlist
     ; warning
-    @(213.36 mm, 116.84 mm): Label 'GPIO22'
-    @(237.49 mm, 123.19 mm): Label 'SCL'
+    @(177.80 mm, 113.03 mm): Label 'GPIO22'
+    @(220.98 mm, 92.71 mm): Label 'SCL'
+[multiple_net_names]: Both GPIO19 and INT are attached to the same items; GPIO19 will be used in the netlist
+    ; warning
+    @(213.36 mm, 95.25 mm): Label 'GPIO19'
+    @(237.49 mm, 107.95 mm): Label 'INT'
 
 ***** Sheet /MotorDriver/
 
